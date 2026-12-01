@@ -4,3 +4,4 @@ __pycache__/
 fetch*.log
 check.log
 *.tmp
+data/raw/
